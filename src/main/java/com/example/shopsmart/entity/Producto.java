@@ -22,4 +22,6 @@ public class Producto {
 
     private String descripcion;
 
+    private Boolean disponible = true;
+
 }
